@@ -1,0 +1,1326 @@
+{
+  "version": "4.34.0",
+  "authoringApp": "ArcGIS Dashboards",
+  "authoringAppVersion": "4.34.0+1fc81e40d7",
+  "maxPaginationRecords": 50000,
+  "maxChartRecords": 10000,
+  "timeZone": "system",
+  "theme": {
+    "id": "light",
+    "type": "defined"
+  },
+  "numberPrefixOverrides": [
+    {
+      "key": "yotta",
+      "symbol": "Y",
+      "enabled": true
+    },
+    {
+      "key": "zeta",
+      "symbol": "Z",
+      "enabled": true
+    },
+    {
+      "key": "exa",
+      "symbol": "E",
+      "enabled": true
+    },
+    {
+      "key": "peta",
+      "symbol": "P",
+      "enabled": true
+    },
+    {
+      "key": "tera",
+      "symbol": "T",
+      "enabled": true
+    },
+    {
+      "key": "giga",
+      "symbol": "G",
+      "enabled": true
+    },
+    {
+      "key": "mega",
+      "symbol": "M",
+      "enabled": true
+    },
+    {
+      "key": "kilo",
+      "symbol": "k",
+      "enabled": true
+    },
+    {
+      "key": "base",
+      "symbol": "",
+      "enabled": true
+    },
+    {
+      "key": "deci",
+      "symbol": "d",
+      "enabled": false
+    },
+    {
+      "key": "centi",
+      "symbol": "c",
+      "enabled": false
+    },
+    {
+      "key": "milli",
+      "symbol": "m",
+      "enabled": false
+    },
+    {
+      "key": "micro",
+      "symbol": "\u00b5",
+      "enabled": false
+    },
+    {
+      "key": "nano",
+      "symbol": "n",
+      "enabled": false
+    }
+  ],
+  "desktopView": {
+    "layout": {
+      "type": "dockingLayout",
+      "rootElement": {
+        "width": 1,
+        "height": 1,
+        "id": "53893758-a08e-4c59-a590-3e7d8f712946",
+        "elements": [
+          {
+            "width": 0.5,
+            "height": 1,
+            "type": "itemLayoutElement",
+            "id": "ebf73c21-2789-4926-a95a-5f6b0093dff0"
+          },
+          {
+            "width": 0.25,
+            "height": 1,
+            "type": "itemLayoutElement",
+            "id": "fe8420f9-c6a9-49f2-8696-3604e3b6bff2"
+          },
+          {
+            "width": 0.125,
+            "height": 1,
+            "type": "itemLayoutElement",
+            "id": "3493dd51-fc6a-4545-9619-e527146832c4"
+          },
+          {
+            "width": 0.0625,
+            "height": 1,
+            "type": "itemLayoutElement",
+            "id": "fb1b0b6f-e05b-4e13-a099-d7009a615d1d"
+          },
+          {
+            "width": 0.03125,
+            "height": 1,
+            "type": "itemLayoutElement",
+            "id": "036287c3-46d9-41ea-b376-f51baf449712"
+          },
+          {
+            "width": 0.01560179866737966,
+            "height": 1,
+            "type": "itemLayoutElement",
+            "id": "2f8ba8a9-33d8-4c3e-b129-6eabe10e2ac1"
+          },
+          {
+            "width": 0.015648201332620345,
+            "height": 1,
+            "type": "itemLayoutElement",
+            "id": "b01a43d0-5e4a-42a1-a109-1d7d48125ae0"
+          }
+        ],
+        "type": "stackLayoutElement",
+        "orientation": "col"
+      }
+    },
+    "type": "desktop",
+    "widgets": [
+      {
+        "id": "2f8ba8a9-33d8-4c3e-b129-6eabe10e2ac1",
+        "name": "Test Auto Create Dash Map",
+        "showLastUpdate": false,
+        "noDataState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "noFilterState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "type": "mapWidget",
+        "flashRepeats": 3,
+        "itemId": "f0e4b479564145d0a68128efbac3051d",
+        "mapTools": [],
+        "showMeasureTool": false,
+        "showNavigation": false,
+        "showPanRotate": false,
+        "showLocate": false,
+        "showCompass": false,
+        "showPopup": true,
+        "scalebarStyle": "none",
+        "editingEnabled": false,
+        "trackedFeatureRadius": 60,
+        "selectTool": {
+          "type": "selectTool",
+          "clickToSelect": false,
+          "advanceSketchTools": []
+        }
+      },
+      {
+        "id": "b01a43d0-5e4a-42a1-a109-1d7d48125ae0",
+        "name": "Indicator (1)",
+        "showLastUpdate": false,
+        "noDataState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "noFilterState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "datasets": [
+          {
+            "type": "serviceDataset",
+            "name": "main",
+            "dataSource": {
+              "type": "layerDataSource",
+              "itemId": "f0e4b479564145d0a68128efbac3051d",
+              "layerId": "19b8eed9f02-layer-25"
+            },
+            "groupByFields": [],
+            "orderByFields": [],
+            "statisticDefinitions": [
+              {
+                "onStatisticField": "OBJECTID",
+                "statisticType": "count",
+                "outStatisticFieldName": "COUNT_OBJECTID"
+              }
+            ],
+            "outFields": [
+              "*"
+            ],
+            "returnDistinctValues": false,
+            "allowSourceDownload": false,
+            "allowSummaryDownload": false
+          }
+        ],
+        "type": "indicatorWidget",
+        "defaultSettings": {
+          "topSection": {
+            "fontSize": 80,
+            "textInfo": {}
+          },
+          "middleSection": {
+            "fontSize": 160,
+            "textInfo": {
+              "text": "{calculated/value}"
+            }
+          },
+          "bottomSection": {
+            "fontSize": 80,
+            "textInfo": {}
+          }
+        },
+        "comparison": "none",
+        "valueFormat": {
+          "name": "value",
+          "prefix": true,
+          "style": "decimal",
+          "useGrouping": true,
+          "maximumFractionDigits": 1
+        },
+        "percentageFormat": {
+          "name": "percentage",
+          "prefix": false,
+          "style": "percent",
+          "useGrouping": true
+        },
+        "ratioFormat": {
+          "name": "ratio",
+          "prefix": false,
+          "style": "decimal",
+          "useGrouping": true,
+          "maximumFractionDigits": 2
+        },
+        "valueType": "statistic",
+        "noValueState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        }
+      },
+      {
+        "id": "036287c3-46d9-41ea-b376-f51baf449712",
+        "name": "Table (1)",
+        "showLastUpdate": false,
+        "noDataState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "noFilterState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "datasets": [
+          {
+            "type": "serviceDataset",
+            "name": "main",
+            "dataSource": {
+              "type": "layerDataSource",
+              "itemId": "f0e4b479564145d0a68128efbac3051d",
+              "layerId": "19b8eed9f02-layer-25"
+            },
+            "groupByFields": [],
+            "orderByFields": [],
+            "statisticDefinitions": [],
+            "maxFeatures": 1000,
+            "outFields": [
+              "*"
+            ],
+            "returnDistinctValues": false,
+            "allowSourceDownload": false,
+            "allowSummaryDownload": false
+          }
+        ],
+        "type": "tableWidget",
+        "dataSettings": {
+          "type": "features",
+          "valueFields": [
+            "ManholeID",
+            "DateofInspection",
+            "Location",
+            "CoverCond"
+          ]
+        },
+        "tableSettings": {
+          "layout": "fit-columns",
+          "scale": "medium",
+          "hoverText": false,
+          "rowStriping": false,
+          "selectionMode": "single",
+          "verticalGrid": {
+            "thickness": 1
+          },
+          "horizontalGrid": {
+            "thickness": 1
+          },
+          "headerSettings": {
+            "rule": {
+              "thickness": 3
+            }
+          }
+        },
+        "columnSettings": [
+          {
+            "title": "Manhole ID",
+            "fieldName": "ManholeID",
+            "textAlign": "left",
+            "isBold": false,
+            "isItalic": false,
+            "isUnderlined": false
+          },
+          {
+            "title": "Date of Inspection",
+            "fieldName": "DateofInspection",
+            "textAlign": "left",
+            "isBold": false,
+            "isItalic": false,
+            "isUnderlined": false
+          },
+          {
+            "title": "Location Description",
+            "fieldName": "Location",
+            "textAlign": "left",
+            "isBold": false,
+            "isItalic": false,
+            "isUnderlined": false
+          },
+          {
+            "title": "Cover Condition",
+            "fieldName": "CoverCond",
+            "textAlign": "right",
+            "isBold": false,
+            "isItalic": false,
+            "isUnderlined": false
+          }
+        ],
+        "editingEnabled": false,
+        "editColumnPlacement": "end"
+      },
+      {
+        "id": "fb1b0b6f-e05b-4e13-a099-d7009a615d1d",
+        "name": "Serial chart (1)",
+        "showLastUpdate": false,
+        "noDataState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "noFilterState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "datasets": [
+          {
+            "type": "serviceDataset",
+            "name": "main",
+            "dataSource": {
+              "type": "layerDataSource",
+              "itemId": "f0e4b479564145d0a68128efbac3051d",
+              "layerId": "19b8eed9f02-layer-25"
+            },
+            "groupByFields": [
+              "DateofInspection"
+            ],
+            "orderByFields": [
+              "DateofInspection ASC"
+            ],
+            "statisticDefinitions": [
+              {
+                "onStatisticField": "OBJECTID",
+                "statisticType": "count",
+                "outStatisticFieldName": "COUNT_OBJECTID"
+              }
+            ],
+            "outFields": [
+              "*"
+            ],
+            "returnDistinctValues": false,
+            "allowSourceDownload": false,
+            "allowSummaryDownload": false
+          }
+        ],
+        "actionMode": "multiSelection",
+        "categoryType": "groupByValues",
+        "type": "serialChartWidget",
+        "valueFormat": {
+          "name": "value",
+          "prefix": true,
+          "style": "decimal",
+          "useGrouping": true,
+          "maximumFractionDigits": 1
+        },
+        "labelFormat": {
+          "name": "label",
+          "prefix": true,
+          "style": "decimal",
+          "useGrouping": true,
+          "maximumFractionDigits": 1
+        },
+        "category": {
+          "labelOverrides": [],
+          "nullLabel": "null",
+          "blankLabel": "blank"
+        },
+        "parseDates": true,
+        "minPeriod": "MM",
+        "categoryAxisLabelsBehavior": "hide",
+        "chartConfig": {
+          "version": "24.4.0",
+          "type": "chart",
+          "orderOptions": {},
+          "colorMatch": false,
+          "axes": [
+            {
+              "type": "chartAxis",
+              "visible": true,
+              "title": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 0,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "bold"
+                  }
+                }
+              },
+              "valueFormat": {
+                "type": "date",
+                "intlOptions": {},
+                "formatPerDateTimeUnit": {
+                  "year": {
+                    "year": "numeric"
+                  },
+                  "month": {
+                    "month": "short"
+                  },
+                  "day": {
+                    "day": "numeric",
+                    "month": "short"
+                  },
+                  "hour": {
+                    "minute": "2-digit",
+                    "hour": "2-digit",
+                    "hour12": false
+                  },
+                  "minute": {
+                    "minute": "2-digit",
+                    "hour": "2-digit",
+                    "hour12": false
+                  },
+                  "second": {
+                    "second": "2-digit",
+                    "minute": "2-digit",
+                    "hour": "2-digit",
+                    "hour12": false
+                  }
+                }
+              },
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "width": 1
+              },
+              "labels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 0,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "normal"
+                  }
+                }
+              },
+              "grid": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "width": 1
+              },
+              "guides": [],
+              "scrollbar": {
+                "width": 15,
+                "gripSize": 22
+              },
+              "tickSpacing": 70
+            },
+            {
+              "type": "chartAxis",
+              "visible": true,
+              "title": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 270,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "bold"
+                  }
+                }
+              },
+              "valueFormat": {
+                "type": "number",
+                "intlOptions": {
+                  "style": "decimal",
+                  "notation": "standard",
+                  "minimumFractionDigits": 0,
+                  "maximumFractionDigits": 1
+                }
+              },
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "width": 1
+              },
+              "labels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 0,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "normal"
+                  }
+                }
+              },
+              "grid": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "width": 1
+              },
+              "guides": [],
+              "buffer": true
+            }
+          ],
+          "series": [
+            {
+              "type": "lineSeries",
+              "id": "COUNT_OBJECTID",
+              "name": "groupByValues",
+              "x": "DateofInspection",
+              "dataLabels": {
+                "type": "chartText",
+                "visible": false,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 0,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "normal"
+                  }
+                }
+              },
+              "dataTooltipVisible": true,
+              "dataTooltipReverseColor": true,
+              "y": "COUNT_OBJECTID",
+              "binTemporalData": true,
+              "temporalBinning": {
+                "size": 1,
+                "unit": "months",
+                "nullPolicy": "interpolate"
+              },
+              "lineSmoothed": false,
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "color": [
+                  20,
+                  158,
+                  206,
+                  255
+                ],
+                "width": 1
+              },
+              "markerVisible": true,
+              "markerSymbol": {
+                "type": "esriSMS",
+                "style": "esriSMSCircle",
+                "color": [
+                  20,
+                  158,
+                  206,
+                  255
+                ],
+                "size": 8,
+                "outline": {
+                  "type": "esriSLS",
+                  "style": "esriSLSSolid",
+                  "color": [
+                    20,
+                    158,
+                    206,
+                    255
+                  ]
+                }
+              },
+              "showArea": true,
+              "areaColor": [
+                20,
+                158,
+                206,
+                0
+              ],
+              "connectLines": true
+            }
+          ],
+          "legend": {
+            "type": "chartLegend",
+            "visible": false,
+            "body": {
+              "type": "esriTS",
+              "angle": 0,
+              "font": {
+                "family": "inherit",
+                "style": "normal",
+                "weight": "normal"
+              }
+            },
+            "position": "bottom"
+          },
+          "horizontalAxisLabelsBehavior": "hide",
+          "cursorCrosshair": {
+            "type": "cursorCrosshair",
+            "verticalLineVisible": true
+          },
+          "stackedType": "sideBySide"
+        }
+      },
+      {
+        "id": "3493dd51-fc6a-4545-9619-e527146832c4",
+        "name": "List (1)",
+        "showLastUpdate": false,
+        "noDataState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "noFilterState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "datasets": [
+          {
+            "type": "serviceDataset",
+            "name": "main",
+            "dataSource": {
+              "type": "layerDataSource",
+              "itemId": "f0e4b479564145d0a68128efbac3051d",
+              "layerId": "19b8eed9f02-layer-25"
+            },
+            "groupByFields": [],
+            "orderByFields": [],
+            "statisticDefinitions": [],
+            "maxFeatures": 25,
+            "outFields": [
+              "*"
+            ],
+            "returnDistinctValues": false,
+            "allowSourceDownload": false,
+            "allowSummaryDownload": false
+          }
+        ],
+        "type": "listWidget",
+        "selectionMode": "single",
+        "iconType": "symbol",
+        "text": "<p><strong>{field/Location}</strong></p><p>Cover: {field/CoverCond} | Date: {field/DateofInspection}</p>",
+        "showFilter": false
+      },
+      {
+        "id": "fe8420f9-c6a9-49f2-8696-3604e3b6bff2",
+        "name": "Pie chart (1)",
+        "showLastUpdate": false,
+        "noDataState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "noFilterState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "datasets": [
+          {
+            "type": "serviceDataset",
+            "name": "main",
+            "dataSource": {
+              "type": "layerDataSource",
+              "itemId": "f0e4b479564145d0a68128efbac3051d",
+              "layerId": "19b8eed9f02-layer-25"
+            },
+            "groupByFields": [
+              "CoverCond"
+            ],
+            "orderByFields": [],
+            "statisticDefinitions": [
+              {
+                "onStatisticField": "OBJECTID",
+                "statisticType": "count",
+                "outStatisticFieldName": "COUNT_OBJECTID"
+              }
+            ],
+            "outFields": [
+              "*"
+            ],
+            "returnDistinctValues": false,
+            "allowSourceDownload": false,
+            "allowSummaryDownload": false
+          }
+        ],
+        "actionMode": "monoSelection",
+        "categoryType": "groupByValues",
+        "type": "pieChartWidget",
+        "chartConfig": {
+          "version": "24.4.0",
+          "type": "chart",
+          "orderOptions": {},
+          "colorMatch": true,
+          "chartRenderer": {
+            "type": "uniqueValue",
+            "field1": "CoverCond",
+            "uniqueValueInfos": [
+              {
+                "label": "Unknown",
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    20,
+                    158,
+                    206,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                },
+                "value": "Unknown"
+              },
+              {
+                "label": "Very Poor",
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    0,
+                    122,
+                    194,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                },
+                "value": "Very Poor"
+              },
+              {
+                "label": "Poor",
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    167,
+                    198,
+                    54,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                },
+                "value": "Poor"
+              },
+              {
+                "label": "Fair",
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    158,
+                    85,
+                    156,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                },
+                "value": "Fair"
+              },
+              {
+                "label": "Good",
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    252,
+                    146,
+                    31,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                },
+                "value": "Good"
+              },
+              {
+                "label": "Very Good",
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    255,
+                    222,
+                    62,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                },
+                "value": "Very Good"
+              },
+              {
+                "label": "Excellent",
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    84,
+                    153,
+                    77,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                },
+                "value": "Excellent"
+              },
+              {
+                "label": "null",
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    214,
+                    214,
+                    214,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                },
+                "value": null
+              },
+              {
+                "label": "blank",
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    214,
+                    214,
+                    214,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                },
+                "value": ""
+              }
+            ]
+          },
+          "series": [
+            {
+              "type": "pieSeries",
+              "id": "main",
+              "name": "main",
+              "x": "CoverCond",
+              "dataLabels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 0,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "normal"
+                  }
+                }
+              },
+              "dataTooltipVisible": true,
+              "dataTooltipReverseColor": true,
+              "optimizeDataLabelsOverlapping": true,
+              "alignDataLabels": true,
+              "innerRadius": 0,
+              "startAngle": 270,
+              "y": "COUNT_OBJECTID",
+              "ticks": {
+                "type": "pieTick",
+                "lineSymbol": {
+                  "type": "esriSLS",
+                  "style": "esriSLSSolid",
+                  "color": [
+                    214,
+                    214,
+                    214,
+                    127.5
+                  ]
+                }
+              },
+              "fillSymbol": {
+                "type": "esriSFS",
+                "style": "esriSFSSolid",
+                "color": [
+                  214,
+                  214,
+                  214,
+                  255
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "style": "esriSLSSolid",
+                  "width": 0
+                }
+              },
+              "dataLabelsOffset": 10,
+              "sliceGrouping": {
+                "sliceId": "__other-slice__",
+                "percentageThreshold": 0,
+                "fillSymbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid",
+                  "color": [
+                    214,
+                    214,
+                    214,
+                    255
+                  ],
+                  "outline": {
+                    "type": "esriSLS",
+                    "style": "esriSLSSolid",
+                    "width": 0
+                  }
+                }
+              }
+            }
+          ],
+          "legend": {
+            "type": "chartLegend",
+            "visible": false,
+            "body": {
+              "type": "esriTS",
+              "angle": 0,
+              "font": {
+                "family": "inherit",
+                "size": 11,
+                "style": "normal",
+                "weight": "normal"
+              }
+            },
+            "position": "bottom",
+            "displayPercentage": false,
+            "displayNumericValue": true,
+            "labelMaxWidth": 100,
+            "valueLabelMaxWidth": 50
+          }
+        },
+        "dataLabelsFormat": "percentage",
+        "valueFormat": {
+          "name": "value",
+          "prefix": true,
+          "style": "decimal",
+          "useGrouping": true,
+          "maximumFractionDigits": 1
+        },
+        "percentageFormat": {
+          "name": "percentage",
+          "prefix": false,
+          "style": "percent",
+          "useGrouping": true,
+          "maximumFractionDigits": 2
+        }
+      },
+      {
+        "id": "ebf73c21-2789-4926-a95a-5f6b0093dff0",
+        "name": "Gauge (1)",
+        "showLastUpdate": false,
+        "noDataState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "noFilterState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "datasets": [
+          {
+            "type": "staticDataset",
+            "name": "min",
+            "data": 0
+          },
+          {
+            "type": "staticDataset",
+            "name": "max",
+            "data": 100
+          },
+          {
+            "type": "serviceDataset",
+            "name": "main",
+            "dataSource": {
+              "type": "layerDataSource",
+              "itemId": "f0e4b479564145d0a68128efbac3051d",
+              "layerId": "19b8eed9f02-layer-25"
+            },
+            "groupByFields": [],
+            "orderByFields": [],
+            "statisticDefinitions": [
+              {
+                "onStatisticField": "OBJECTID",
+                "statisticType": "count",
+                "outStatisticFieldName": "COUNT_OBJECTID"
+              }
+            ],
+            "outFields": [
+              "*"
+            ],
+            "returnDistinctValues": false,
+            "allowSourceDownload": false,
+            "allowSummaryDownload": false
+          }
+        ],
+        "type": "gaugeWidget",
+        "chartConfig": {
+          "version": "24.4.0",
+          "type": "chart",
+          "orderOptions": {},
+          "subType": "statisticGauge",
+          "innerRadius": 75,
+          "startAngle": -210,
+          "endAngle": 30,
+          "axes": [
+            {
+              "type": "chartAxis",
+              "visible": true,
+              "title": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 0,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "bold"
+                  }
+                }
+              },
+              "valueFormat": {
+                "type": "number",
+                "intlOptions": {
+                  "style": "decimal",
+                  "notation": "standard",
+                  "minimumFractionDigits": 0,
+                  "maximumFractionDigits": 1
+                }
+              },
+              "lineSymbol": {
+                "type": "esriSLS",
+                "style": "esriSLSSolid",
+                "width": 0
+              },
+              "labels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 0,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "normal"
+                  }
+                }
+              },
+              "guides": [
+                {
+                  "type": "chartGuide",
+                  "tooltipReverseColor": true,
+                  "above": false,
+                  "start": "0%",
+                  "end": "100%",
+                  "style": {
+                    "type": "esriSFS",
+                    "style": "esriSFSSolid",
+                    "color": [
+                      214,
+                      214,
+                      214,
+                      255
+                    ]
+                  },
+                  "name": "background",
+                  "visible": true
+                },
+                {
+                  "type": "chartGuide",
+                  "tooltipReverseColor": true,
+                  "above": false,
+                  "start": "0%",
+                  "style": {
+                    "type": "esriSFS",
+                    "style": "esriSFSSolid",
+                    "color": [
+                      20,
+                      158,
+                      206,
+                      255
+                    ]
+                  },
+                  "name": "value",
+                  "visible": true
+                }
+              ],
+              "innerLabel": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 0,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "normal"
+                  },
+                  "verticalAlignment": "middle"
+                }
+              },
+              "needle": {
+                "type": "gaugeNeedle",
+                "visible": false,
+                "startWidth": 8,
+                "endWidth": 1,
+                "innerRadius": 0,
+                "symbol": {
+                  "type": "esriSFS",
+                  "style": "esriSFSSolid"
+                }
+              },
+              "ticks": {
+                "type": "gaugeAxisTick",
+                "visible": false
+              },
+              "onlyShowFirstAndLastLabels": true
+            }
+          ],
+          "series": [
+            {
+              "type": "gaugeSeries",
+              "id": "main",
+              "name": "main",
+              "x": "COUNT_OBJECTID",
+              "dataLabels": {
+                "type": "chartText",
+                "visible": true,
+                "content": {
+                  "type": "esriTS",
+                  "angle": 0,
+                  "font": {
+                    "family": "inherit",
+                    "style": "normal",
+                    "weight": "normal"
+                  }
+                }
+              },
+              "dataTooltipVisible": true,
+              "dataTooltipReverseColor": true
+            }
+          ]
+        },
+        "valueType": "statistic",
+        "style": "progress",
+        "displayAsPercentage": false,
+        "valueFormat": {
+          "name": "value",
+          "prefix": true,
+          "style": "decimal",
+          "useGrouping": true,
+          "maximumFractionDigits": 1
+        },
+        "noValueState": {
+          "verticalAlignment": "middle",
+          "showTopCaption": true,
+          "showBottomCaption": true
+        },
+        "colorThresholds": []
+      }
+    ],
+    "settings": {
+      "allowElementResizing": false,
+      "allowElementExpansion": false,
+      "allowReset": false
+    },
+    "header": {
+      "type": "header",
+      "title": "{item/title}",
+      "logoSize": "small",
+      "backgroundImageSizing": "fit-height",
+      "normalBackgroundImagePlacement": "left",
+      "horizontalBackgroundImagePlacement": "top",
+      "showSignOutMenu": true,
+      "selectors": [
+        {
+          "id": "a1479048-8794-4635-9451-8362e86d9b15",
+          "name": "Category selector (1)",
+          "showLastUpdate": false,
+          "noDataState": {
+            "verticalAlignment": "middle",
+            "showTopCaption": true,
+            "showBottomCaption": true
+          },
+          "noFilterState": {
+            "verticalAlignment": "middle",
+            "showTopCaption": true,
+            "showBottomCaption": true
+          },
+          "datasets": [
+            {
+              "type": "serviceDataset",
+              "name": "main",
+              "dataSource": {
+                "type": "layerDataSource",
+                "itemId": "f0e4b479564145d0a68128efbac3051d",
+                "layerId": "19b8eed9f02-layer-25"
+              },
+              "groupByFields": [],
+              "orderByFields": [],
+              "statisticDefinitions": [],
+              "maxFeatures": 50,
+              "outFields": [
+                "*"
+              ],
+              "returnDistinctValues": false,
+              "allowSourceDownload": false,
+              "allowSummaryDownload": false
+            }
+          ],
+          "type": "categorySelectorWidget",
+          "category": {
+            "type": "features",
+            "itemText": "{field/CoverCond}"
+          },
+          "selection": {
+            "allowNone": false,
+            "noneLabelPlacement": "first",
+            "type": "single",
+            "defaultSelection": "first"
+          },
+          "showFilter": false,
+          "displayType": "list",
+          "maxSize": "compact",
+          "presentationMode": "dropdown"
+        }
+      ],
+      "subtitlePlacement": "sameLine",
+      "showMargin": true,
+      "menuContents": []
+    }
+  },
+  "elementMappings": {}
+}
